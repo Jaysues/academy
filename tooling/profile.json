@@ -1,0 +1,11 @@
+{
+  "languages": [
+    "biome",
+    "python",
+    "shell",
+    "yaml",
+    "markdown",
+    "workflows"
+  ],
+  "exclude": []
+}

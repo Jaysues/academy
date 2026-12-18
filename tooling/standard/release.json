@@ -1,0 +1,93 @@
+{
+  "version": "43f1fd62ae82",
+  "files": {
+    "tooling/check.ts": {
+      "sha256": "446d4e6671071fdb6136e71a5a2bcfb396f888fc697e0ad63c6c920b015bf74c",
+      "executable": false
+    },
+    "tooling/standard/bun.lock": {
+      "sha256": "b1ba27d90cfd2ed458da94a42a7753be51c099bc30cfe5e4b489ed49a22133b7",
+      "executable": false
+    },
+    "tooling/standard/config/biome.base.json": {
+      "sha256": "11bc688ef9fa2d932ace1fbdad184b9f7f46eada348f807dda9d102e0b942be3",
+      "executable": false
+    },
+    "tooling/standard/config/commitlint.base.json": {
+      "sha256": "61f86ab4deefc3309e847470edcc347bafd9776156741cf0161ab3ab91e1de1e",
+      "executable": false
+    },
+    "tooling/standard/config/markdownlint.base.json": {
+      "sha256": "24299188b37890cf64cc38e0bbcc86718234fe0b01d44f83e415a8f9bcf9546f",
+      "executable": false
+    },
+    "tooling/standard/config/prettier.base.json": {
+      "sha256": "6122233c5dda11cea1d281eb5dc6dcc94054df80aa9b0075dbf17d2f6d2ee05c",
+      "executable": false
+    },
+    "tooling/standard/config/ruff.base.json": {
+      "sha256": "5e9f92485816667bc2a518171085b4649d5b271e142ba3a6b2aa707af0be992e",
+      "executable": false
+    },
+    "tooling/standard/hooks/commit-msg": {
+      "sha256": "e4c358185caf726cd18a1b0a9cab2454ee379d9f281ed9227c93c0f735e40566",
+      "executable": true
+    },
+    "tooling/standard/hooks/pre-commit": {
+      "sha256": "513df1e17900181c952ddad2568d69fdf24c43800dc59c5bf7b714667949740a",
+      "executable": true
+    },
+    "tooling/standard/package.json": {
+      "sha256": "7f66a4c8943fb2c9eec64dbe013bb8689a20b4190742b2c17ef494fa7a028d92",
+      "executable": false
+    },
+    "tooling/standard/src/cli.ts": {
+      "sha256": "53325a10b75deffb478eaf5f399a1415e9972d1d957d34ad421740079e744290",
+      "executable": false
+    },
+    "tooling/standard/src/commits.ts": {
+      "sha256": "8da5ec35b24e23c9549d0dd20b5fd287c10e7d72c618e5f372bb21464fd16a0d",
+      "executable": false
+    },
+    "tooling/standard/src/files.ts": {
+      "sha256": "9441caeb1d5eac07e9db31f6ef9c10f3aa560ba29f6bec0b97c7837ad023ca69",
+      "executable": false
+    },
+    "tooling/standard/src/git.ts": {
+      "sha256": "ff81ff7e3fc29d82e846cf36437e113a2d89af72e8e2720b59a27bd28a3b218f",
+      "executable": false
+    },
+    "tooling/standard/src/hooks.ts": {
+      "sha256": "4d813188fa6f15aebd9d7c55066c895509e7636ddd3c076463e5574c9b67c234",
+      "executable": false
+    },
+    "tooling/standard/src/layout.ts": {
+      "sha256": "8f818780acb538e37b5232cb2f01bdad4d979c52d93280b9bca3d0c0c1c2762a",
+      "executable": false
+    },
+    "tooling/standard/src/profile.ts": {
+      "sha256": "2306427e328c4d9b998dcaac872f53b4bca60068b32216d104eb1eece7ffc5a3",
+      "executable": false
+    },
+    "tooling/standard/src/release.ts": {
+      "sha256": "a51abcc68e904a19e4032cad1750def606df4e1650e30c071be4c3b0087e6598",
+      "executable": false
+    },
+    "tooling/standard/src/repair.ts": {
+      "sha256": "3de63f3d6e1da4e9a5847887fee8554334a762d6eaba5a57cdf7b9a345ba6279",
+      "executable": false
+    },
+    "tooling/standard/src/runner.ts": {
+      "sha256": "ecb90c28f0a149812a0fa1176d6e2629f5c9886dc07650e29e004ebc55e24cb9",
+      "executable": false
+    },
+    "tooling/standard/src/tools.ts": {
+      "sha256": "3c38f5522b24e1d15d93a9e53d400d82c6f2a3160830a53de4aeccb963624408",
+      "executable": false
+    },
+    "tooling/standard/tools.json": {
+      "sha256": "0730e6a0146228d62618c99e9c70a75878433fdda50a83cb00ebac9df9af26cd",
+      "executable": false
+    }
+  }
+}

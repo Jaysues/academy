@@ -1,0 +1,14 @@
+{
+  "name": "jaysues-tooling",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/lint": "21.3.0",
+    "conventional-changelog-conventionalcommits": "10.4.1",
+    "markdownlint-cli2": "0.25.0",
+    "prettier": "3.10.3",
+    "yaml": "2.9.1"
+  }
+}
